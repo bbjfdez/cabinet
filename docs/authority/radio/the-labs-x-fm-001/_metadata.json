@@ -542,5 +542,32 @@
       }
     ],
     "spotify_ids":"https://cabinet.bbjprojek.org/docs/authority/radio/the-labs-x-fm-001/optional-packages/_sptracklist17.txt"
+  },
+  {
+    "id":"18",
+    "name":"The Labs X FM (DLC 18)",
+    "date":"2026-12-12",
+    "songs":12,
+    "size":96349140 ,
+    "version":3.1,
+    "builder":"dynelarsen",
+    "buildtype":"production",
+    "info_url":"https://cabinet.bbjprojek.org/docs/authority/radio/the-labs-x-fm-001/optional-packages/dlc18",
+    "download_url":"https://ac.bbjprojek.org:444/infra/radio/thelabsxfm/18.%20The%20Labs%20X%20FM%20(DLC%2018).mp3",
+    "hosts":[
+      {
+        "hostuser":"cliff lane",
+        "versions":[
+          "zero"
+        ]
+      },
+      {
+        "hostuser":"andee",
+        "versions":[
+          "zero"
+        ]
+      }
+    ],
+    "spotify_ids":"https://cabinet.bbjprojek.org/docs/authority/radio/the-labs-x-fm-001/optional-packages/_sptracklist18.txt"
   }
 ]
